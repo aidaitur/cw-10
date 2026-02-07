@@ -15,7 +15,7 @@ const CategoryPage = () => {
     }, [dispatch]);
 
     const handleEdit = (id: string) => {
-        alert("Edit category " + id); // можно потом открыть модалку для редактирования
+        alert("Edit category " + id);
     };
 
     return (
@@ -35,7 +35,6 @@ const CategoryPage = () => {
 
             <h1 className="text-center mb-4">Categories</h1>
 
-            {/* Список категорий через компонент */}
             <div className="list-group mb-4">
                 {categories.map(c => (
                     <CategoryItem
