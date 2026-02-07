@@ -102,10 +102,9 @@ const TransactionModal = ({ onClose, transaction }: Props) => {
                             <label className="form-label">Amount (KGS)</label>
                             <input
                                 type="number"
-                                min={0}
                                 className="form-control"
                                 value={amount}
-                                onChange={e => setAmount(Math.abs(Number(e.target.value)))}
+                                onChange={e => setAmount(Number(e.target.value))}
                             />
                         </div>
 
